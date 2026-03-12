@@ -1,29 +1,60 @@
 # PCA and Clustering Assignment – Wine Dataset
 
-This repository contains the implementation of Principal Component Analysis (PCA)
-and K-Means clustering on the Wine dataset as part of a Data Science practical
-assignment.
+ ## Dataset
 
-The objective of this assignment is to reduce dimensionality using PCA and
-analyze the impact of PCA on clustering performance.
+Wine Dataset (wine.csv)
 
-## Work Performed
-- Loaded and explored the Wine dataset
-- Performed exploratory data analysis (EDA)
-- Standardized the dataset
-- Applied Principal Component Analysis (PCA)
-- Visualized explained variance using scree plot
-- Performed K-Means clustering on original data
-- Performed K-Means clustering on PCA-reduced data
-- Compared clustering performance before and after PCA
+ ## Objective
 
-## Tools and Technologies
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Google Colab
+The objective of this assignment is to understand how Principal Component Analysis (PCA) can be used for dimensionality reduction and how clustering results change when PCA is applied before clustering.
 
+ Tasks Performed
+
+ 1. Exploratory Data Analysis (EDA)
+
+* Loaded the wine dataset.
+* Checked dataset structure and basic statistics.
+* Visualized feature distributions using histograms.
+* Analyzed correlations between features using a correlation heatmap.
+
+ 2. Data Preprocessing
+
+* Standardized the dataset using StandardScaler to ensure that all features have mean 0 and standard deviation 1.
+
+### 3. Dimensionality Reduction using PCA
+
+* Applied Principal Component Analysis (PCA).
+* Identified the number of important principal components using explained variance and scree plot.
+* Transformed the dataset into principal components.
+
+### 4. Clustering on Original Data
+
+* Applied K-Means clustering on the standardized dataset.
+* Visualized clustering results.
+* Evaluated clustering performance using Silhouette Score and Davies-Bouldin Index.
+
+### 5. Clustering on PCA Transformed Data
+
+* Applied K-Means clustering on PCA-transformed dataset.
+* Visualized PCA clusters using scatter plot.
+
+### 6. Comparison and Analysis
+
+* Compared clustering results obtained from original dataset and PCA-transformed dataset.
+* Analyzed how dimensionality reduction impacts clustering performance and visualization.
+
+### 7. Conclusion
+
+PCA helped reduce the dimensionality of the dataset while preserving most of the important information.
+Clustering after PCA made the clusters easier to visualize and reduced computational complexity.
+
+## Technologies Used
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Scikit-learn
+* Jupyter Notebook
 
